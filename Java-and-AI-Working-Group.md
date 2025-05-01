@@ -1,4 +1,4 @@
 Welcome to the Java and AI Working Group wiki!
 
 This group was formed following the discussions in the Java Community Process Executive Committee:
-(https://jcp.org/aboutJava/communityprocess/ec-public/materials/2025-02-11/PMO-topics-February-2025.pdf)
+https://jcp.org/aboutJava/communityprocess/ec-public/materials/2025-02-11/PMO-topics-February-2025.pdf
