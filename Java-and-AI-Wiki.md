@@ -44,6 +44,10 @@ We aim to:
 - **Slides:** [Java and AI presentation (PPTX)](https://github.com/user-attachments/files/20071935/Java-and-AI-WG.pptx)  
 </details>
 
+
+June 24th 
+August 5th 
+September 30th (next meeting) 
 ---
 
 ## 🤝 How to participate  
