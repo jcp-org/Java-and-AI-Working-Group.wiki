@@ -9,16 +9,6 @@ This group was formed following discussions in the **Java Community Process (JCP
 
 ---
 
-## Quick navigation  
-
-- 🌐 [Overview](#overview)  
-- ▶️ [Meetings](#meetings)  
-- 🤝 [How to participate](#how-to-participate)  
-- 📚 [Resources](#resources)  
-- ❓ [FAQ](#faq)  
-
----
-
 ## 🌐 Overview  
 
 The **Java and AI Working Group** is an initiative of the **JCP Executive Committee**.  
@@ -28,8 +18,6 @@ We aim to:
 - Share knowledge about **libraries, frameworks, and tooling** that bridge Java and AI.  
 - Support the adoption of **Java for AI/ML applications** in education, research, and industry.  
 - Provide a community space for **developers, educators, and contributors**.  
-
-> Whether you’re a Java developer curious about AI, or an AI researcher exploring JVM integration, this group is for you.  
 
 ---
 
@@ -56,12 +44,6 @@ We aim to:
 
 ---
 
-## 🤝 How to participate  
-
-- **Join the meetings**: Sessions are held quarterly via Zoom (open to JCP members & invited community). 
-
----
-
 ## 📚 Resources  
 
 - [OpenJDK](https://openjdk.org/) — Core Java platform developments  
@@ -69,16 +51,3 @@ We aim to:
 - [TensorFlow Java](https://www.tensorflow.org/jvm) — TensorFlow for JVM  
 - [JCP](https://jcp.org/) — Learn more about the Java Community Process  
 
----
-
-## ❓ FAQ  
-
-<details>
-  <summary><strong>Who should join?</strong></summary>
-Anyone interested in the future of Java + AI: JVM developers, ML practitioners, educators, and students.  
-</details>
-
-<details>
-  <summary><strong>Do I need AI expertise?</strong></summary>
-Not at all! Curiosity and interest in learning are more important than prior AI experience.  
-</details>
