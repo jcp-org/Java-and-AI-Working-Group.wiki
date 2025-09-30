@@ -43,9 +43,9 @@ We aim to:
 - **Topic:** New presentation template
 - ** Slides:** [September 2025 Java and AI presentation](https://github.com/user-attachments/files/22603826/Java.and.AI.JCP.EC.WG.Slides.-.September2025.pdf) 
 </details>
-<details><strong>August 5, 2025</strong>
+<details><summary><strong>August 5, 2025</strong></summary>
 </details>
-<details><strong>June 24, 2025</strong>
+<details><summary><strong>June 24, 2025</strong></summary>
 </details>
 <details>
   <summary><strong>April 29, 2025</strong> — Java and AI presentation</summary>
