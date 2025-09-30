@@ -47,7 +47,12 @@ We aim to:
 
 June 24th 
 August 5th 
-September 30th (next meeting) 
+<details>
+<summary><strong>September 30, 2025</strong> - Java and AI presentation</summary>
+
+- **Topic:** 
+- ** Slides:** [September 2025 Java and AI presentation](https://github.com/user-attachments/files/22603826/Java.and.AI.JCP.EC.WG.Slides.-.September2025.pdf) 
+</details>
 ---
 
 ## 🤝 How to participate  
