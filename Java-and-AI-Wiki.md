@@ -50,7 +50,7 @@ August 5th
 <details>
 <summary><strong>September 30, 2025</strong> - Java and AI presentation</summary>
 
-- **Topic:** 
+- **Topic:** New presentation template
 - ** Slides:** [September 2025 Java and AI presentation](https://github.com/user-attachments/files/22603826/Java.and.AI.JCP.EC.WG.Slides.-.September2025.pdf) 
 </details>
 ---
