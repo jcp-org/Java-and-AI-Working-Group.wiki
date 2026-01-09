@@ -25,6 +25,10 @@ We aim to:
 
 ### 2025  
 
+<details><summary><strong>October 3, 2025</strong> - Java and AI presentation</summary>
+- **Topic:** New presentation template
+- **Slides:** [October 2025 Java and AI presentation](https://github.com/user-attachments/files/24537379/Java_and_AI-JCP_EC-WG-Slides-Oct2.pdf)
+</details>
 <details>
 <summary><strong>September 30, 2025</strong> - Java and AI presentation</summary>
 
