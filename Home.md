@@ -57,4 +57,5 @@ We aim to:
 - [Deep Java Library (DJL)](https://djl.ai/) — Deep learning in Java  
 - [TensorFlow Java](https://www.tensorflow.org/jvm) — TensorFlow for JVM  
 - [JCP](https://jcp.org/) — Learn more about the Java Community Process  
+- [LangChain4j](https://github.com/langchain4j) - Simplify integration of LLMs into Java applications.
 
