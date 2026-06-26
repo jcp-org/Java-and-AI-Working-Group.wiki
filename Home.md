@@ -10,7 +10,7 @@ This group was formed following discussions in the **Java Community Process (JCP
 ---
 
 ## 📑 Table of Contents
-- [🌐 Overview](#-purpose)
+- [🌐 Overview](#-overview)
 - [📰 Articles](#-articles)
 - [📂 Materials](#-materials)
 - [🤝 How JUGs Can Participate](#-how-jugs-can-participate)
