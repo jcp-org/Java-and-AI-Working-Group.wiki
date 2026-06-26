@@ -7,6 +7,21 @@
 This group was formed following discussions in the **Java Community Process (JCP) Executive Committee**:  
 <https://jcp.org/aboutJava/communityprocess/ec-public/materials/2025-02-11/PMO-topics-February-2025.pdf>
 
+
+## 📑 Table of Contents
+- [✨ Purpose](#-purpose)
+- [📰 Articles](#-articles)
+- [📂 Materials](#-materials)
+- [🤝 How JUGs Can Participate](#-how-jugs-can-participate)
+- [🎥 Videos](#-videos)
+- [🌟 Experience of JUG Leaders and Their Success Stories](#-experience-of-jug-leaders-and-their-success-stories)
+- [🎓 Oracle Academy](#-oracle-academy)
+- [📘 Information Hosted on Wiki Page](#-information-hosted-on-wiki-page)
+- [🔧 Resources](#-resources)
+- [🎨 Duke Artwork for Java in Education](#-duke-artwork-for-java-in-education)
+
+
+
 ---
 
 ## 🌐 Overview  
