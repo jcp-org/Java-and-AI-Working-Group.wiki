@@ -11,17 +11,9 @@ This group was formed following discussions in the **Java Community Process (JCP
 
 ## 📑 Table of Contents
 - [🌐 Overview](#-overview)
-- [📰 Articles](#-articles)
+- [▶️ Meetings](#-meetings)
 - [📂 Materials](#-materials)
-- [🤝 How JUGs Can Participate](#-how-jugs-can-participate)
-- [🎥 Videos](#-videos)
-- [🌟 Experience of JUG Leaders and Their Success Stories](#-experience-of-jug-leaders-and-their-success-stories)
-- [🎓 Oracle Academy](#-oracle-academy)
-- [📘 Information Hosted on Wiki Page](#-information-hosted-on-wiki-page)
-- [🔧 Resources](#-resources)
-- [🎨 Duke Artwork for Java in Education](#-duke-artwork-for-java-in-education)
-
-
+- [📚 Resources](#-resources)
 
 ---
 
@@ -80,4 +72,3 @@ We aim to:
 - [TensorFlow Java](https://www.tensorflow.org/jvm) — TensorFlow for JVM  
 - [JCP](https://jcp.org/) — Learn more about the Java Community Process  
 - [LangChain4j](https://github.com/langchain4j) - Simplify integration of LLMs into Java applications.
-
