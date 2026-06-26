@@ -2,7 +2,7 @@
 
 ![Status](https://img.shields.io/badge/status-active-brightgreen) ![Meeting cadence](https://img.shields.io/badge/meetings-quarterly-blue) ![Focus](https://img.shields.io/badge/focus-Java%20%2B%20AI%20integration-purple)
 
-**Goal.** Explore the intersection of **Java** and **Artificial Intelligence**, share knowledge, and identify opportunities where Java can better support AI/ML applications.  
+**Goal** Explore the intersection of **Java** and **Artificial Intelligence**, share knowledge, and identify opportunities where Java can better support AI/ML applications.  
 
 This group was formed following discussions in the **Java Community Process (JCP) Executive Committee**:  
 <https://jcp.org/aboutJava/communityprocess/ec-public/materials/2025-02-11/PMO-topics-February-2025.pdf>
@@ -10,7 +10,7 @@ This group was formed following discussions in the **Java Community Process (JCP
 ---
 
 ## 📑 Table of Contents
-- [✨ Purpose](#-purpose)
+- [🌐 Overview](#-purpose)
 - [📰 Articles](#-articles)
 - [📂 Materials](#-materials)
 - [🤝 How JUGs Can Participate](#-how-jugs-can-participate)
