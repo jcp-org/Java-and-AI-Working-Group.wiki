@@ -49,6 +49,11 @@ We aim to:
 - **Slides:** [Java and AI presentation (PPTX)](https://github.com/user-attachments/files/20071935/Java-and-AI-WG.pptx)  
 </details>
 
+
+---
+
+## 📂 Materials
+
 ---
 
 ## 📚 Resources  
