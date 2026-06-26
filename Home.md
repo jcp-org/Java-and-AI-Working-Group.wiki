@@ -7,6 +7,7 @@
 This group was formed following discussions in the **Java Community Process (JCP) Executive Committee**:  
 <https://jcp.org/aboutJava/communityprocess/ec-public/materials/2025-02-11/PMO-topics-February-2025.pdf>
 
+---
 
 ## 📑 Table of Contents
 - [✨ Purpose](#-purpose)
