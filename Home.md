@@ -11,7 +11,7 @@ This group was formed following discussions in the **Java Community Process (JCP
 
 ## 📑 Table of Contents
 - [🌐 Overview](#-overview)
-- [▶️ Meeting](#-meeting)
+- [▶️ Meetings](#-meetings)
 - [📂 Materials](#-materials)
 - [📚 Resources](#-resources)
 
@@ -29,7 +29,7 @@ We aim to:
 
 ---
 
-## ▶️ Meeting
+## ▶️ Meetings
 
 ### 2025  
 
