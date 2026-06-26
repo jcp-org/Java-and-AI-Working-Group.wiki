@@ -38,14 +38,14 @@ We aim to:
 <summary><strong>October 2, 2025</strong> - Java and AI presentation</summary>
 
 - **Topic:** New presentation template
-- ** Slides:**  [October Java and AI presentation](https://github.com/user-attachments/files/25190025/Java.and.AI.JCP.EC.WG.Slides.Oct2%2BDev07.pptx)
+- Slides: [October Java and AI presentation](https://github.com/user-attachments/files/25190025/Java.and.AI.JCP.EC.WG.Slides.Oct2%2BDev07.pptx)
 </details>
 
 <details>
 <summary><strong>September 30, 2025</strong> - Java and AI presentation</summary>
 
 - **Topic:** New presentation template
-- ** Slides:** [September 2025 Java and AI presentation](https://github.com/user-attachments/files/22668609/Java_and_AI-JCP_EC-WG-Slides-Oct2.pdf) 
+- Slides: [September 2025 Java and AI presentation](https://github.com/user-attachments/files/22668609/Java_and_AI-JCP_EC-WG-Slides-Oct2.pdf) 
 </details>
 <details><summary><strong>August 5, 2025</strong></summary>
 </details>
@@ -55,7 +55,7 @@ We aim to:
   <summary><strong>April 29, 2025</strong> — Java and AI presentation</summary>
 
 - **Topic:** Opportunities and challenges of Java in AI workloads  
-- **Slides:** [Java and AI presentation (PPTX)](https://github.com/user-attachments/files/20071935/Java-and-AI-WG.pptx)  
+- Slides: [Java and AI presentation (PPTX)](https://github.com/user-attachments/files/20071935/Java-and-AI-WG.pptx)  
 </details>
 
 ---
