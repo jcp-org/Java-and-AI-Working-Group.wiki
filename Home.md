@@ -32,6 +32,16 @@ We aim to:
 <a id="meetings"></a>
 ## ▶️ Meetings
 
+### 2026
+
+<details>
+<summary><strong>August 25, 2026</strong> - Java and AI presentation</summary>
+
+- **Topic:** New presentation template
+- Slides: [August Java and AI presentation](https://github.com/user-attachments/files/31706724/Java.and.AI.JCP.EC.WG.Slides.Aug2026.-.Read-Only.pptx)
+
+</details>
+
 ### 2025  
 
 <details>
