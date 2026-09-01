@@ -72,7 +72,8 @@ We aim to:
 
 ## 📂 Materials
 
-- [October Java and AI presentation](https://github.com/user-attachments/files/25190025/Java.and.AI.JCP.EC.WG.Slides.Oct2%2BDev07.pptx) - Use these slides to disseminate information in your development teams, communities, Java User Groups, and Java related events
+- [August Java and AI presentation](https://github.com/user-attachments/files/31706724/Java.and.AI.JCP.EC.WG.Slides.Aug2026.-.Read-Only.pptx)
+- Use these slides to disseminate information in your development teams, communities, Java User Groups, and Java related events
 
 ---
 
