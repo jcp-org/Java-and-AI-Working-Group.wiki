@@ -35,10 +35,22 @@ We aim to:
 ### 2026
 
 <details>
+<summary><strong>October 2, 2026</strong> - Java and AI presentations</summary>
+
+- **Topic:** New presentation template
+- Slides: [October 2026 Java and AI presentation](https://github.com/user-attachments/files/35430125/Java_and_AI-JCP_EC_WG_Slides-Sep2026v3.pptx)
+
+- **Topic:** Why Java Matters: From Education to AI
+- Slides: [October 2026 university talk on why Java matters](https://github.com/user-attachments/files/35430371/Why-Java-Matters-From-Education-to-AI-v2.pptx)
+
+</details>
+
+
+<details>
 <summary><strong>August 25, 2026</strong> - Java and AI presentation</summary>
 
 - **Topic:** New presentation template
-- Slides: [August Java and AI presentation](https://github.com/user-attachments/files/31706724/Java.and.AI.JCP.EC.WG.Slides.Aug2026.-.Read-Only.pptx)
+- Slides: [August 2026 Java and AI presentation](https://github.com/user-attachments/files/31706724/Java.and.AI.JCP.EC.WG.Slides.Aug2026.-.Read-Only.pptx)
 
 </details>
 
@@ -48,7 +60,7 @@ We aim to:
 <summary><strong>October 2, 2025</strong> - Java and AI presentation</summary>
 
 - **Topic:** New presentation template
-- Slides: [October Java and AI presentation](https://github.com/user-attachments/files/25190025/Java.and.AI.JCP.EC.WG.Slides.Oct2%2BDev07.pptx)
+- Slides: [October 2025 Java and AI presentation](https://github.com/user-attachments/files/25190025/Java.and.AI.JCP.EC.WG.Slides.Oct2%2BDev07.pptx)
 </details>
 
 <details>
@@ -72,7 +84,7 @@ We aim to:
 
 ## 📂 Materials
 
-- [August Java and AI presentation](https://github.com/user-attachments/files/31706724/Java.and.AI.JCP.EC.WG.Slides.Aug2026.-.Read-Only.pptx)
+- [October 2026 Java and AI presentation](https://github.com/user-attachments/files/35430125/Java_and_AI-JCP_EC_WG_Slides-Sep2026v3.pptx)
 - Use these slides to disseminate information in your development teams, communities, Java User Groups, and Java related events
 
 ---
